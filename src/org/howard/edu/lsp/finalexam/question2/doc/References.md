@@ -1,7 +1,7 @@
 # References
 
 ## AI tools
-- Claude (Anthropic) – shareable conversation URL: ADD YOUR SHAREABLE CONVERSATION URL HERE
+- Claude (Anthropic) – shareable conversation URL: (https://claude.ai/share/e60f6cde-fd41-4587-a34b-ccd46312b10f)
 
 ## Internet resources
 - None
