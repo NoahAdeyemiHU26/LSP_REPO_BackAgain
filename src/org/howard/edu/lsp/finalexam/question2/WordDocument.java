@@ -1,0 +1,23 @@
+package org.howard.edu.lsp.finalexam.question2;
+
+/**
+ * A Word document.
+ */
+public class WordDocument implements Document {
+
+    /**
+     * Creates a Word document.
+     */
+    public WordDocument() {
+    }
+
+    /**
+     * Generates this Word document.
+     *
+     * @return the message {@code "Generating Word document"}
+     */
+    @Override
+    public String generate() {
+        return "Generating Word document";
+    }
+}
